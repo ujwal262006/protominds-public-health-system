@@ -1,124 +1,79 @@
-🚀 Quick Start
-Setup the demo
+## Demo Overview
+
+This demo focuses on the **live behavior** of the system rather than
+repeating conceptual or architectural details already covered in the
+README and About section.
+
+The demo highlights:
+- Real-time interaction with the citizen interface
+- Dynamic alert generation based on user inputs
+- Live monitoring through the admin dashboard
+
+---
+
+## Demo Setup & Execution
+
+### Step 1: Initialize Demo Environment
+
+```bash
 python setup_demo.py
+```
+### Step 2: Launch Demo Application
 
-Start the application
+```bash
 python start_demo.py
+```
 
-Access the demo
+---
 
-Main Interface: http://localhost:5000
+## Demo Interfaces
 
-Admin Dashboard: http://localhost:5000/admin
+- **Citizen Interface:** http://localhost:5000  
+- **Admin Dashboard:** http://localhost:5000/admin  
 
-🎯 Demo Features
-🧑‍⚕️ User Health Assistant
+---
 
-✅ Interactive health guidance using rule-based logic
+## Demo Features (Visible During Execution)
 
-✅ English & Hindi language support
+### Citizen Interface
 
-✅ Sample queries for quick testing
+- Rule-based health guidance responses  
+- English and Hindi query handling  
+- Optional, consent-based location input  
+- Immediate feedback based on input patterns  
 
-✅ Optional location sharing (user consent based)
+---
 
-✅ Early symptom pattern detection
+### Admin Dashboard
 
-✅ Real-time system statistics
+- Location-wise alert visualization  
+- Aggregated user interaction statistics  
+- Alert severity indicators  
+- Live system activity updates  
 
-🏛️ Admin Dashboard
+---
 
-✅ Location-wise health alert monitoring
+## Suggested Demo Walkthrough
 
-✅ User interaction statistics
+1. Enter a basic health query in English  
+   - Example: `I have fever and cough`
 
-✅ Alert severity tracking
+2. Enter a health query in Hindi  
+   - Example: `मुझे सिरदर्द है`
 
-✅ System activity overview
+3. Submit a query with location enabled
 
-✅ Emergency response visibility
+4. Switch to the Admin Dashboard to:
+   - Observe generated alerts  
+   - Review live statistics  
 
-🧠 Core System Capabilities
+This walkthrough demonstrates **end-to-end system behavior** within a
+short presentation window.
 
-✅ Rule-based health information engine
+---
 
-✅ Multilingual text handling (English / Hindi)
+## Demo Notes
 
-✅ SQLite database for interaction storage
-
-✅ Location-based symptom clustering logic
-
-✅ Early outbreak detection workflow
-
-✅ Privacy-first, opt-in data collection
-
-⚠️ Disclaimer:
-This system does NOT provide medical diagnosis or prescriptions.
-It is designed for public health awareness and early warning support only.
-
-📱 WhatsApp Integration (Demo)
-Requirements
-
-Twilio WhatsApp Sandbox
-
-ngrok for local tunneling
-
-Steps
-ngrok http 5000
-
-
-Set Twilio webhook:
-
-https://<ngrok-id>.ngrok.io/whatsapp_webhook
-
-🎭 Presentation Demo Flow (Recommended)
-
-1️⃣ Ask in English
-
-“I have fever and cough”
-
-2️⃣ Ask in Hindi
-
-“मुझे सिरदर्द है”
-
-3️⃣ Enable location sharing
-
-“I have fever”
-
-4️⃣ Show alert generation
-
-5️⃣ Open Admin Dashboard
-
-View alerts
-
-View statistics
-
-🌟 Key Highlights for Judges
-
-🏥 Public Health Focus, not generic chatbot
-
-📍 Location-based early warning
-
-📱 Works on basic phones via WhatsApp
-
-🇮🇳 Local language support
-
-🔒 Privacy-first design
-
-⚡ Fast, lightweight, deployable prototype
-
-👥 Team ProtoMinds
-
-Ujwal Parashar
-
-Namya Jain
-
-Manav Jain
-
-Srishti Gupta
-
-Shaurya Gupta
-
-🧾 Project Status
-
-Hackathon Prototype – PPT & Demo Ready
+- The demo uses local storage and simulated data flows  
+- All alerts and statistics are generated in real time  
+- The environment is optimized for fast, reliable presentations  
