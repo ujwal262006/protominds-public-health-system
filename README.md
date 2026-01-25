@@ -1,97 +1,128 @@
-🧠 ProtoMinds – Public Health Support System
+# VEDURA
 
-ProtoMinds is a public health support system designed to provide
-verified disease awareness, multilingual health guidance, and
-location-based early outbreak alerts using messaging platforms like WhatsApp.
+## Government-Oriented Public Health Awareness & Early Signal Intelligence Platform
 
-⚠️ Important:
-This system does NOT provide medical diagnosis or prescriptions.
-ProtoMinds supports public health awareness and early warning only.
+Vedura is a public health awareness and early warning support platform designed to assist government bodies, public health authorities, and local administrations in monitoring community-level health signals while simultaneously providing verified, multilingual health guidance to citizens.
 
-🎯 Why ProtoMinds?
+Vedura operates at the pre-clinical public health layer, focusing on early awareness, prevention, and population-level insight rather than individual diagnosis or treatment.
 
-Most digital health solutions focus on diagnosis or hospital workflows.
-ProtoMinds focuses on early awareness and prevention, especially for:
+---
 
-Rural and semi-urban populations
+## Important Disclaimer
 
-Users with limited access to healthcare infrastructure
+Vedura does not provide medical diagnosis or prescribe treatment.
 
-Messaging-first users (WhatsApp / basic smartphones)
+The platform is intended strictly for:
 
-Early detection of symptom patterns before outbreaks escalate
+- Public health awareness  
+- Early signal detection  
+- Decision support for authorities  
 
-ProtoMinds is designed to assist public health authorities,
-not to replace doctors or medical professionals.
+---
 
-🚀 Features
+## Problem Context
 
-📱 WhatsApp & Web-based health guidance
+Most digital health systems are designed around:
 
-🌐 Multilingual support (English & Hindi)
+- Clinical diagnosis and treatment  
+- Hospital-centric workflows  
+- Individual-level medical decision making  
 
-📍 Consent-based location symptom clustering
+However, public health governance requires a different approach focused on prevention and early awareness.
 
-🚨 Early outbreak alerts for authorities
+Key unmet needs include:
 
-📊 Admin dashboard for monitoring trends
+- Early identification of symptom patterns  
+- Community-level health awareness  
+- Low-cost and scalable access channels  
+- Language and infrastructure inclusivity  
 
-🔒 Privacy-first, rule-based decision system
+Vedura is designed to address this population-health gap.
 
-🛠️ Tech Stack
+---
 
-Backend: Flask (Python)
+## Platform Overview
 
-Database: SQLite
+Vedura is a dual-layer public health platform.
 
-Messaging: Twilio WhatsApp API
+### 1. Citizen Health Awareness Layer
 
-Frontend: HTML, CSS, JavaScript
+This layer provides:
 
-Optional: Gemini (assistive language understanding only)
+- Verified, easy-to-understand health guidance  
+- Multilingual support (English and Hindi)  
+- Symptom-based awareness (not diagnosis)  
+- Clear emergency escalation instructions (Emergency: 108)  
+- Messaging-first access via WhatsApp and the web  
 
-Gemini is used only to improve language clarity when needed.
-All health logic, alerts, and decisions remain rule-based.
+---
 
-📊 System Flow
-User
-  → Messaging Platform (WhatsApp / Web)
-  → Language Detection
-  → Rule-based Health Logic
-  → Optional Location Processing (Consent-based)
-  → Health Guidance / Early Alert Detection
-  → Admin Dashboard (Monitoring & Alerts)
+### 2. Public Health Intelligence Layer (Authorities)
 
-⚖️ Ethical & Safety Considerations
+This layer enables:
 
-❌ No medical diagnosis
+- Consent-based aggregation of symptom signals  
+- Location-level clustering of health trends  
+- Early identification of abnormal symptom patterns  
+- Monitoring dashboards for trend analysis  
+- Decision support for preventive advisories  
 
-❌ No prescription generation
+---
 
-✅ Verified, human-readable guidance only
+## What Vedura Is and Is Not
 
-✅ Explicit emergency escalation instructions (108)
+### Vedura is not:
 
-✅ Minimal data collection with user consent
+- A diagnostic chatbot  
+- A replacement for doctors  
+- A clinical decision-making system  
 
-🧪 Demo Access
+### Vedura is:
 
-User Interface: /
+- A public health awareness infrastructure  
+- A prevention-first intelligence platform  
+- A messaging-native system for large-scale reach  
+- A governance-support tool  
 
-Admin Dashboard: /admin
+The conversational interface is only an access mechanism, not the core product.
 
-👥 Team ProtoMinds
+---
 
-Ujwal Parashar
+## Core Capabilities
 
-Namya Jain
+- Messaging-first citizen interaction  
+- Multilingual health awareness delivery  
+- Rule-based and explainable health logic  
+- Consent-driven location signal aggregation  
+- Early outbreak signal detection  
+- Authority dashboard for monitoring trends  
+- Privacy-first system architecture  
 
-Manav Jain
+---
 
-Shrishti Gupta
+## Technology Stack
 
-Shaurya Gupta
+- Backend: Flask (Python)  
+- Database: SQLite  
+- Messaging Interface: Twilio WhatsApp API  
+- Frontend: HTML, CSS, JavaScript  
+- Optional Language Assistance: Gemini (non-decisional)  
 
-📄 License
+---
 
-For hackathon and educational purposes only.
+
+## Team Vedura
+
+- Ujwal Parashar  
+- Namya Jain  
+- Manav Jain  
+- Srishti Gupta  
+- Shaurya Gupta  
+
+---
+
+## Final Note
+
+Vedura is positioned as public health infrastructure, not a consumer chatbot.
+
+Its value lies in early awareness, prevention, and system-level intelligence for public health governance.
